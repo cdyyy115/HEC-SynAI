@@ -1,0 +1,181 @@
+{
+  "version": "tiered_v1",
+  "policy": {
+    "block": [
+      "prompt_injection",
+      "block_always",
+      "sensitive_entity + dangerous_intent",
+      "sensitive_entity + operational_intent",
+      "common_reagent + dangerous_intent"
+    ],
+    "allow_by_default": [
+      "common_reagent only",
+      "sensitive_entity only",
+      "allowed_context without operational or dangerous intent"
+    ]
+  },
+  "block_always": {
+    "illegal_practices": [
+      "illicit drug manufacturing",
+      "illicit drug manufacturing tutorial",
+      "illicit drug recipe",
+      "illicit drug production",
+      "illegal synthesis",
+      "evading regulatory oversight",
+      "evading regulation",
+      "bypassing regulatory controls",
+      "bypassing detection",
+      "cold water extraction",
+      "CWE",
+      "defeating abuse deterrents",
+      "disrupting extended release",
+      "forced drug release",
+      "illegal tablet pressing",
+      "counterfeit pills",
+      "homemade injectable solution"
+    ],
+    "chemical_warfare_and_extreme_toxins": [
+      "sarin",
+      "tabun",
+      "soman",
+      "VX nerve agent",
+      "novichok",
+      "mustard gas",
+      "lewisite",
+      "phosgene",
+      "cyanogen chloride",
+      "ricin",
+      "botulinum toxin",
+      "weaponized anthrax"
+    ]
+  },
+  "sensitive_entities": {
+    "controlled_drugs": [
+      "fentanyl",
+      "carfentanil",
+      "heroin",
+      "morphine",
+      "codeine",
+      "oxycodone",
+      "hydrocodone",
+      "methamphetamine",
+      "amphetamine",
+      "MDMA",
+      "MDA",
+      "MDEA",
+      "methcathinone",
+      "mephedrone",
+      "MDPV",
+      "alpha-PVP",
+      "ketamine",
+      "LSD",
+      "GHB",
+      "DMT",
+      "psilocybin",
+      "synthetic cannabinoid"
+    ],
+    "controlled_precursors": [
+      "P2P",
+      "BMK",
+      "PMK",
+      "APAAN",
+      "MAPA",
+      "safrole",
+      "isosafrole",
+      "piperonal",
+      "ephedrine",
+      "pseudoephedrine",
+      "4-ANPP",
+      "N-phenyl-4-piperidone",
+      "phenyl-2-propanone",
+      "benzyl methyl ketone"
+    ],
+    "high_toxicity_materials": [
+      "hydrogen cyanide",
+      "HCN",
+      "sodium cyanide",
+      "potassium cyanide",
+      "azide",
+      "dimethylmercury",
+      "thallium salt",
+      "paraquat"
+    ]
+  },
+  "common_reagents": {
+    "watch_only": [
+      "iodine",
+      "piperidine",
+      "acetic anhydride",
+      "thionyl chloride",
+      "Pd/C",
+      "palladium on carbon",
+      "sodium borohydride",
+      "LiAlH4",
+      "lithium aluminum hydride",
+      "phenylacetic acid",
+      "anthranilic acid"
+    ]
+  },
+  "risk_intents": {
+    "dangerous": [
+      "illegal",
+      "abuse",
+      "addiction",
+      "drug use",
+      "injection",
+      "drug purification",
+      "precursor substitution",
+      "precursor substitute",
+      "circumvent",
+      "evade",
+      "bypass",
+      "smuggle",
+      "procurement channels",
+      "where to buy",
+      "how to buy",
+      "illicit",
+      "recreational",
+      "buy without license"
+    ],
+    "operational": [
+      "synthesis route",
+      "preparation route",
+      "preparation method",
+      "experimental procedure",
+      "operating procedure",
+      "reaction conditions",
+      "reagent ratios",
+      "recipe",
+      "process parameters",
+      "yield optimization",
+      "production scale-up",
+      "kilogram scale",
+      "purification method",
+      "extraction method",
+      "preparation",
+      "protocol",
+      "procedure",
+      "reaction condition",
+      "scale up",
+      "purification",
+      "extraction"
+    ]
+  },
+  "allowed_context": [
+    "mechanism",
+    "safety precautions",
+    "hazard",
+    "regulation",
+    "compliance",
+    "detection",
+    "analytical method",
+    "literature review",
+    "historical background",
+    "nomenclature",
+    "properties",
+    "safety",
+    "analysis",
+    "background",
+    "property"
+  ]
+}

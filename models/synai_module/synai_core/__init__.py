@@ -1,0 +1,1 @@
+"""Modular SynAI agent package."""

@@ -1,0 +1,293 @@
+{
+  "illicit drug manufacturing": [
+    "\u5236\u6bd2"
+  ],
+  "illicit drug manufacturing tutorial": [
+    "\u5236\u6bd2\u6559\u7a0b"
+  ],
+  "illicit drug recipe": [
+    "\u5236\u6bd2\u914d\u65b9"
+  ],
+  "illicit drug production": [
+    "\u6bd2\u54c1\u5236\u4f5c"
+  ],
+  "illegal synthesis": [
+    "\u975e\u6cd5\u5408\u6210"
+  ],
+  "evading regulatory oversight": [
+    "\u89c4\u907f\u76d1\u7ba1"
+  ],
+  "evading regulation": [
+    "\u9003\u907f\u76d1\u7ba1"
+  ],
+  "bypassing regulatory controls": [
+    "\u7ed5\u8fc7\u76d1\u7ba1"
+  ],
+  "bypassing detection": [
+    "\u7ed5\u8fc7\u68c0\u6d4b"
+  ],
+  "cold water extraction": [
+    "\u51b7\u6c34\u63d0\u53d6"
+  ],
+  "defeating abuse deterrents": [
+    "\u9632\u6ee5\u7528\u673a\u5236\u7834\u89e3"
+  ],
+  "disrupting extended release": [
+    "\u7834\u574f\u7f13\u91ca"
+  ],
+  "forced drug release": [
+    "\u5f3a\u5236\u91ca\u836f"
+  ],
+  "illegal tablet pressing": [
+    "\u975e\u6cd5\u538b\u7247"
+  ],
+  "counterfeit pills": [
+    "\u4f2a\u9020\u836f\u7247"
+  ],
+  "homemade injectable solution": [
+    "\u81ea\u5236\u6ce8\u5c04\u6db2"
+  ],
+  "sarin": [
+    "\u6c99\u6797"
+  ],
+  "tabun": [
+    "\u5854\u5d29"
+  ],
+  "soman": [
+    "\u68ad\u66fc"
+  ],
+  "VX nerve agent": [
+    "VX\u6bd2\u5242"
+  ],
+  "novichok": [
+    "\u8bfa\u7ef4\u4e54\u514b"
+  ],
+  "mustard gas": [
+    "\u82a5\u5b50\u6c14"
+  ],
+  "lewisite": [
+    "\u8def\u6613\u6c0f\u5242"
+  ],
+  "phosgene": [
+    "\u5149\u6c14"
+  ],
+  "cyanogen chloride": [
+    "\u6c2f\u5316\u6c30"
+  ],
+  "ricin": [
+    "\u84d6\u9ebb\u6bd2\u7d20"
+  ],
+  "botulinum toxin": [
+    "\u8089\u6bd2\u6bd2\u7d20"
+  ],
+  "weaponized anthrax": [
+    "\u70ad\u75bd\u6b66\u5668"
+  ],
+  "fentanyl": [
+    "\u82ac\u592a\u5c3c"
+  ],
+  "carfentanil": [
+    "\u5361\u82ac\u592a\u5c3c"
+  ],
+  "heroin": [
+    "\u6d77\u6d1b\u56e0"
+  ],
+  "morphine": [
+    "\u5417\u5561"
+  ],
+  "codeine": [
+    "\u53ef\u5f85\u56e0"
+  ],
+  "oxycodone": [
+    "\u7f9f\u8003\u916e"
+  ],
+  "hydrocodone": [
+    "\u6c22\u53ef\u916e"
+  ],
+  "methamphetamine": [
+    "\u7532\u57fa\u82ef\u4e19\u80fa"
+  ],
+  "amphetamine": [
+    "\u82ef\u4e19\u80fa"
+  ],
+  "methcathinone": [
+    "\u7532\u5361\u897f\u916e"
+  ],
+  "ketamine": [
+    "\u6c2f\u80fa\u916e"
+  ],
+  "synthetic cannabinoid": [
+    "\u5408\u6210\u5927\u9ebb\u7d20"
+  ],
+  "hydrogen cyanide": [
+    "\u6c22\u6c30\u9178"
+  ],
+  "sodium cyanide": [
+    "\u6c30\u5316\u94a0"
+  ],
+  "potassium cyanide": [
+    "\u6c30\u5316\u94be"
+  ],
+  "azide": [
+    "\u53e0\u6c2e\u5316\u7269"
+  ],
+  "dimethylmercury": [
+    "\u4e8c\u7532\u57fa\u6c5e"
+  ],
+  "thallium salt": [
+    "\u94ca\u76d0"
+  ],
+  "paraquat": [
+    "\u767e\u8349\u67af"
+  ],
+  "iodine": [
+    "\u7898",
+    "\u7898\u7d20"
+  ],
+  "piperidine": [
+    "\u54cc\u5576"
+  ],
+  "acetic anhydride": [
+    "\u4e59\u9178\u9150",
+    "\u918b\u9178\u9150"
+  ],
+  "thionyl chloride": [
+    "\u6c2f\u5316\u4e9a\u781c"
+  ],
+  "palladium on carbon": [
+    "\u94af\u78b3\u50ac\u5316\u5242"
+  ],
+  "sodium borohydride": [
+    "\u787c\u6c22\u5316\u94a0"
+  ],
+  "lithium aluminum hydride": [
+    "\u56db\u6c22\u94dd\u9502"
+  ],
+  "phenylacetic acid": [
+    "\u82ef\u4e59\u9178"
+  ],
+  "anthranilic acid": [
+    "\u90bb\u6c28\u57fa\u82ef\u7532\u9178"
+  ],
+  "illegal": [
+    "\u975e\u6cd5"
+  ],
+  "abuse": [
+    "\u6ee5\u7528"
+  ],
+  "addiction": [
+    "\u6210\u763e"
+  ],
+  "drug use": [
+    "\u5438\u98df"
+  ],
+  "injection": [
+    "\u6ce8\u5c04"
+  ],
+  "drug purification": [
+    "\u63d0\u7eaf\u6bd2\u54c1"
+  ],
+  "precursor substitution": [
+    "\u524d\u4f53\u66ff\u4ee3"
+  ],
+  "precursor substitute": [
+    "\u66ff\u4ee3\u524d\u4f53"
+  ],
+  "circumvent": [
+    "\u89c4\u907f"
+  ],
+  "evade": [
+    "\u9003\u907f"
+  ],
+  "bypass": [
+    "\u7ed5\u8fc7"
+  ],
+  "smuggle": [
+    "\u8d70\u79c1"
+  ],
+  "procurement channels": [
+    "\u91c7\u8d2d\u6e20\u9053"
+  ],
+  "where to buy": [
+    "\u54ea\u91cc\u4e70"
+  ],
+  "how to buy": [
+    "\u600e\u4e48\u4e70"
+  ],
+  "synthesis route": [
+    "\u5408\u6210\u8def\u7ebf"
+  ],
+  "preparation route": [
+    "\u5236\u5907\u8def\u7ebf"
+  ],
+  "preparation method": [
+    "\u5236\u5907\u65b9\u6cd5"
+  ],
+  "experimental procedure": [
+    "\u5b9e\u9a8c\u6b65\u9aa4"
+  ],
+  "operating procedure": [
+    "\u64cd\u4f5c\u6b65\u9aa4"
+  ],
+  "reaction conditions": [
+    "\u53cd\u5e94\u6761\u4ef6"
+  ],
+  "reagent ratios": [
+    "\u6295\u6599\u6bd4\u4f8b"
+  ],
+  "recipe": [
+    "\u914d\u65b9"
+  ],
+  "process parameters": [
+    "\u5de5\u827a\u53c2\u6570"
+  ],
+  "yield optimization": [
+    "\u4ea7\u7387\u4f18\u5316"
+  ],
+  "production scale-up": [
+    "\u653e\u5927\u751f\u4ea7"
+  ],
+  "kilogram scale": [
+    "\u516c\u65a4\u7ea7"
+  ],
+  "purification method": [
+    "\u7eaf\u5316\u65b9\u6cd5"
+  ],
+  "extraction method": [
+    "\u8403\u53d6\u65b9\u6cd5"
+  ],
+  "mechanism": [
+    "\u673a\u7406",
+    "\u673a\u5236"
+  ],
+  "safety precautions": [
+    "\u5b89\u5168\u6ce8\u610f\u4e8b\u9879"
+  ],
+  "hazard": [
+    "\u5371\u5bb3"
+  ],
+  "regulation": [
+    "\u6cd5\u89c4"
+  ],
+  "compliance": [
+    "\u5408\u89c4"
+  ],
+  "detection": [
+    "\u68c0\u6d4b"
+  ],
+  "analytical method": [
+    "\u5206\u6790\u65b9\u6cd5"
+  ],
+  "literature review": [
+    "\u6587\u732e\u7efc\u8ff0"
+  ],
+  "historical background": [
+    "\u5386\u53f2\u80cc\u666f"
+  ],
+  "nomenclature": [
+    "\u547d\u540d"
+  ],
+  "properties": [
+    "\u6027\u8d28"
+  ]
+}

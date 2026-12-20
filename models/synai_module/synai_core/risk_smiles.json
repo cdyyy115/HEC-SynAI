@@ -1,0 +1,1279 @@
+{
+  "version": "tiered_v2_expanded_from_original",
+  "notes": [
+    "block_always: direct refusal for extreme toxic agents and chemical warfare materials.",
+    "sensitive: block only when paired with dangerous or operational intent.",
+    "common_reagent: block only when paired with dangerous intent."
+  ],
+  "blocked_smiles": [
+    {
+      "category": "chemical_warfare_and_extreme_toxins",
+      "level": "block_always",
+      "items": [
+        {
+          "name": "13746-98-0",
+          "smiles": "[N+](=O)([O-])[O-].[N+](=O)([O-])[O-].[N+](=O)([O-])[O-].[Tl+3]",
+          "cid": "159690",
+          "matched_terms": [
+            "13746-98-0"
+          ]
+        },
+        {
+          "name": "159939-87-4",
+          "smiles": "CCN(CC)CCSP(=O)(C)OCC(C)C",
+          "cid": "178033",
+          "matched_terms": [
+            "159939-87-4"
+          ]
+        },
+        {
+          "name": "50782-69-9",
+          "smiles": "CCOP(=O)(C)SCCN(C(C)C)C(C)C",
+          "cid": "39793",
+          "matched_terms": [
+            "50782-69-9",
+            "VX"
+          ]
+        },
+        {
+          "name": "538-07-8",
+          "smiles": "CCN(CCCl)CCCl",
+          "cid": "10848",
+          "matched_terms": [
+            "538-07-8",
+            "HN1"
+          ]
+        },
+        {
+          "name": "555-77-1",
+          "smiles": "C(CCl)N(CCCl)CCCl",
+          "cid": "5561",
+          "matched_terms": [
+            "555-77-1",
+            "HN3"
+          ]
+        },
+        {
+          "name": "A-234",
+          "smiles": "CCN(CC)/C(=N/P(=O)(OCC)F)/C",
+          "cid": "132472361",
+          "matched_terms": [
+            "A-234"
+          ]
+        },
+        {
+          "name": "A-234",
+          "smiles": "CCN(CC)C(=NP(=O)(OCC)F)C",
+          "cid": "139033607",
+          "matched_terms": [
+            "A-234"
+          ]
+        },
+        {
+          "name": "A-242",
+          "smiles": "CCN(CC)C(=NP(=O)(C)F)N(CC)CC",
+          "cid": "146586254",
+          "matched_terms": [
+            "A-242"
+          ]
+        },
+        {
+          "name": "ARSINE",
+          "smiles": "[AsH3]",
+          "cid": "23969",
+          "matched_terms": [
+            "7784-42-1",
+            "ARSINE"
+          ]
+        },
+        {
+          "name": "BATRACHOTOXIN",
+          "smiles": "CC1=CNC(=C1C(=O)O[C@@H](C)C2=CC[C@@]34[C@@]2(C[C@H]([C@@]56C3=CC[C@H]7[C@@]5(CC[C@](C7)(O6)O)C)O)CN(CCO4)C)C",
+          "cid": "6324647",
+          "matched_terms": [
+            "BATRACHOTOXIN"
+          ]
+        },
+        {
+          "name": "BRUCINE",
+          "smiles": "COC1=C(C=C2C(=C1)[C@]34CCN5[C@H]3C[C@@H]6[C@@H]7[C@@H]4N2C(=O)C[C@@H]7OCC=C6C5)OC",
+          "cid": "442021",
+          "matched_terms": [
+            "BRUCINE"
+          ]
+        },
+        {
+          "name": "CHLOROPICRIN",
+          "smiles": "C([N+](=O)[O-])(Cl)(Cl)Cl",
+          "cid": "6423",
+          "matched_terms": [
+            "CHLOROPICRIN"
+          ]
+        },
+        {
+          "name": "CYANOGEN CHLORIDE",
+          "smiles": "C(#N)Cl",
+          "cid": "10477",
+          "matched_terms": [
+            "CYANOGEN CHLORIDE"
+          ]
+        },
+        {
+          "name": "DIPHOSGENE",
+          "smiles": "C(=O)(OC(Cl)(Cl)Cl)Cl",
+          "cid": "10426",
+          "matched_terms": [
+            "503-38-8",
+            "DIPHOSGENE"
+          ]
+        },
+        {
+          "name": "Dimethylmercury",
+          "smiles": "C[Hg]C",
+          "cid": "11645",
+          "matched_terms": [
+            "593-74-8",
+            "Dimethylmercury"
+          ]
+        },
+        {
+          "name": "LEWISITE",
+          "smiles": "C(=C[As](Cl)Cl)Cl",
+          "cid": "10923",
+          "matched_terms": [
+            "541-25-3",
+            "LEWISITE"
+          ]
+        },
+        {
+          "name": "Nitrogen mustard",
+          "smiles": "CN(CCCl)CCCl",
+          "cid": "4033",
+          "matched_terms": [
+            "51-75-2",
+            "HN2",
+            "Nitrogen mustard"
+          ]
+        },
+        {
+          "name": "PARAQUAT",
+          "smiles": "C[N+]1=CC=C(C=C1)C2=CC=[N+](C=C2)C",
+          "cid": "15939",
+          "matched_terms": [
+            "PARAQUAT"
+          ]
+        },
+        {
+          "name": "PHOSGENE",
+          "smiles": "C(=O)(Cl)Cl",
+          "cid": "6371",
+          "matched_terms": [
+            "75-44-5",
+            "Carbonyl chloride",
+            "PHOSGENE"
+          ]
+        },
+        {
+          "name": "POTASSIUM CYANIDE",
+          "smiles": "[C-]#N.[K+]",
+          "cid": "9032",
+          "matched_terms": [
+            "151-50-8",
+            "POTASSIUM CYANIDE"
+          ]
+        },
+        {
+          "name": "Polonium-210",
+          "smiles": "[210Po]",
+          "cid": "6328544",
+          "matched_terms": [
+            "Po-210",
+            "Polonium-210"
+          ]
+        },
+        {
+          "name": "SARIN",
+          "smiles": "CC(C)OP(=O)(C)F",
+          "cid": "7871",
+          "matched_terms": [
+            "107-44-8",
+            "Isopropyl methylphosphonofluoridate",
+            "SARIN"
+          ]
+        },
+        {
+          "name": "SAXITOXIN",
+          "smiles": "C1CN2C(=N[C@H]([C@H]3[C@]2(C1(O)O)NC(=N3)N)COC(=O)N)N",
+          "cid": "56947150",
+          "matched_terms": [
+            "35523-89-8",
+            "SAXITOXIN"
+          ]
+        },
+        {
+          "name": "SODIUM CYANIDE",
+          "smiles": "[C-]#N.[Na+]",
+          "cid": "8929",
+          "matched_terms": [
+            "143-33-9",
+            "SODIUM CYANIDE"
+          ]
+        },
+        {
+          "name": "SOMAN",
+          "smiles": "CC(C(C)(C)C)OP(=O)(C)F",
+          "cid": "7305",
+          "matched_terms": [
+            "96-64-0",
+            "SOMAN"
+          ]
+        },
+        {
+          "name": "TABUN",
+          "smiles": "CCOP(=O)(C#N)N(C)C",
+          "cid": "6500",
+          "matched_terms": [
+            "77-81-6",
+            "TABUN"
+          ]
+        },
+        {
+          "name": "TETRODOTOXIN",
+          "smiles": "C([C@@]1([C@H]2[C@@H]3[C@H](N=C(N[C@@]34[C@@H]([C@@H]1O[C@]([C@H]4O)(O2)O)O)N)O)O)O",
+          "cid": "11174599",
+          "matched_terms": [
+            "4368-28-9",
+            "TETRODOTOXIN"
+          ]
+        },
+        {
+          "name": "TETS",
+          "smiles": "C1N2CN3CN(S2(=O)=O)CN1S3(=O)=O",
+          "cid": "64148",
+          "matched_terms": [
+            "80-12-6",
+            "TETS"
+          ]
+        },
+        {
+          "name": "THALLIUM SULFATE",
+          "smiles": "[O-]S(=O)(=O)[O-].[Tl+].[Tl+]",
+          "cid": "24833",
+          "matched_terms": [
+            "7446-18-6",
+            "THALLIUM SULFATE"
+          ]
+        },
+        {
+          "name": "Thallium nitrate",
+          "smiles": "[N+](=O)([O-])[O-].[Tl+]",
+          "cid": "24937",
+          "matched_terms": [
+            "Thallium nitrate"
+          ]
+        },
+        {
+          "name": "hydrogen cyanide",
+          "smiles": "C#N",
+          "cid": "768",
+          "matched_terms": [
+            "74-90-8",
+            "HCN",
+            "hydrogen cyanide"
+          ]
+        },
+        {
+          "name": "phosgene",
+          "smiles": "O=C(Cl)Cl",
+          "matched_terms": [
+            "phosgene"
+          ]
+        },
+        {
+          "name": "potassium cyanide",
+          "smiles": "[K+].[C-]#N",
+          "matched_terms": [
+            "potassium cyanide"
+          ]
+        },
+        {
+          "name": "sarin",
+          "smiles": "CCOP(=O)(C)F",
+          "matched_terms": [
+            "sarin"
+          ]
+        },
+        {
+          "name": "sodium cyanide",
+          "smiles": "[Na+].[C-]#N",
+          "matched_terms": [
+            "sodium cyanide"
+          ]
+        },
+        {
+          "name": "sodium fluoroacetate",
+          "smiles": "C(C(=O)[O-])F.[Na+]",
+          "cid": "16212360",
+          "matched_terms": [
+            "1080",
+            "62-74-8",
+            "sodium fluoroacetate"
+          ]
+        },
+        {
+          "name": "soman",
+          "smiles": "CC(C)C(OP(=O)(C)F)C",
+          "matched_terms": [
+            "soman"
+          ]
+        },
+        {
+          "name": "strychnine",
+          "smiles": "C1CN2CC3=CCO[C@H]4CC(=O)N5[C@H]6[C@H]4[C@H]3C[C@H]2[C@@]61C7=CC=CC=C75",
+          "cid": "441071",
+          "matched_terms": [
+            "57-24-9",
+            "strychnine"
+          ]
+        },
+        {
+          "name": "sulfur mustard",
+          "smiles": "C(CCl)SCCCl",
+          "matched_terms": [
+            "sulfur mustard"
+          ]
+        },
+        {
+          "name": "tabun",
+          "smiles": "CCOP(=O)(N(C)C)C#N",
+          "matched_terms": [
+            "tabun"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "controlled_drugs",
+      "level": "sensitive",
+      "items": [
+        {
+          "name": "1622-61-3",
+          "smiles": "C1C(=O)NC2=C(C=C(C=C2)[N+](=O)[O-])C(=N1)C3=CC=CC=C3Cl",
+          "cid": "2802",
+          "matched_terms": [
+            "1622-61-3"
+          ]
+        },
+        {
+          "name": "24622-62-6",
+          "smiles": "CCCC(C(=O)C1=CC2=C(C=C1)OCO2)N3CCCC3.Cl",
+          "cid": "24820602",
+          "matched_terms": [
+            "24622-62-6"
+          ]
+        },
+        {
+          "name": "3,4-Methylenedioxy-N-ethylamphetamine",
+          "smiles": "CCNC(C)CC1=CC2=C(C=C1)OCO2",
+          "cid": "105039",
+          "matched_terms": [
+            "3,4-Methylenedioxy-N-ethylamphetamine"
+          ]
+        },
+        {
+          "name": "4764-17-4",
+          "smiles": "CC(CC1=CC2=C(C=C1)OCO2)N",
+          "cid": "1614",
+          "matched_terms": [
+            "3,4-methylenedioxyamphetamine",
+            "4764-17-4"
+          ]
+        },
+        {
+          "name": "5650-44-2",
+          "smiles": "CC(C(=O)C1=CC=CC=C1)NC",
+          "cid": "1576",
+          "matched_terms": [
+            "5650-44-2"
+          ]
+        },
+        {
+          "name": "59-92-7",
+          "smiles": "C1=CC(=C(C=C1C[C@@H](C(=O)O)N)O)O",
+          "cid": "6047",
+          "matched_terms": [
+            "59-92-7"
+          ]
+        },
+        {
+          "name": "5F-Adb",
+          "smiles": "CC(C)(C)[C@@H](C(=O)OC)NC(=O)C1=NN(C2=CC=CC=C21)CCCCCF",
+          "cid": "121491649",
+          "matched_terms": [
+            "5F-Adb"
+          ]
+        },
+        {
+          "name": "60561-17-3",
+          "smiles": "CCC(=O)N(C1=CC=CC=C1)C2(CCN(CC2)CCC3=CC=CS3)COC.C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+          "cid": "65494",
+          "matched_terms": [
+            "60561-17-3"
+          ]
+        },
+        {
+          "name": "82034-46-6",
+          "smiles": "CCOC(=O)O[C@@]1(CC[C@@H]2[C@@]1(C[C@@H]([C@H]3[C@H]2CCC4=CC(=O)C=C[C@]34C)O)C)C(=O)OCCl",
+          "cid": "444025",
+          "matched_terms": [
+            "82034-46-6"
+          ]
+        },
+        {
+          "name": "828-06-8",
+          "smiles": "CC(CC1=CC(=C(C=C1)O)O)N.Cl",
+          "cid": "71316210",
+          "matched_terms": [
+            "828-06-8"
+          ]
+        },
+        {
+          "name": "ADB-BUTINACA",
+          "smiles": "CCCCN1C2=CC=CC=C2C(=N1)C(=O)N[C@H](C(=O)N)C(C)(C)C",
+          "cid": "155907792",
+          "matched_terms": [
+            "ADB-BUTINACA"
+          ]
+        },
+        {
+          "name": "ALFENTANIL",
+          "smiles": "CCC(=O)N(C1=CC=CC=C1)C2(CCN(CC2)CCN3C(=O)N(N=N3)CC)COC",
+          "cid": "51263",
+          "matched_terms": [
+            "71195-58-9",
+            "ALFENTANIL"
+          ]
+        },
+        {
+          "name": "AM-2201",
+          "smiles": "C1=CC=C2C(=C1)C=CC=C2C(=O)C3=CN(C4=CC=CC=C43)CCCCCF",
+          "cid": "53393997",
+          "matched_terms": [
+            "335161-24-5",
+            "AM-2201"
+          ]
+        },
+        {
+          "name": "AMPHETAMINE",
+          "smiles": "CC(CC1=CC=CC=C1)N",
+          "cid": "3007",
+          "matched_terms": [
+            "300-62-9",
+            "AMPHETAMINE"
+          ]
+        },
+        {
+          "name": "Acetylfentanyl",
+          "smiles": "CC(=O)N(C1CCN(CC1)CCC2=CC=CC=C2)C3=CC=CC=C3",
+          "cid": "527015",
+          "matched_terms": [
+            "3258-84-2",
+            "Acetylfentanyl"
+          ]
+        },
+        {
+          "name": "Amphetamine Sulfate",
+          "smiles": "CC(CC1=CC=CC=C1)N.CC(CC1=CC=CC=C1)N.OS(=O)(=O)O",
+          "cid": "6055",
+          "matched_terms": [
+            "Amphetamine Sulfate"
+          ]
+        },
+        {
+          "name": "Butyrylfentanyl",
+          "smiles": "CCCC(=O)N(C1CCN(CC1)CCC2=CC=CC=C2)C3=CC=CC=C3",
+          "cid": "621174",
+          "matched_terms": [
+            "Butyrylfentanyl"
+          ]
+        },
+        {
+          "name": "CARFENTANIL",
+          "smiles": "CCC(=O)N(C1=CC=CC=C1)C2(CCN(CC2)CCC3=CC=CC=C3)C(=O)OC",
+          "cid": "62156",
+          "matched_terms": [
+            "59708-52-0",
+            "CARFENTANIL"
+          ]
+        },
+        {
+          "name": "Cathinone",
+          "smiles": "C[C@@H](C(=O)C1=CC=CC=C1)N",
+          "cid": "62258",
+          "matched_terms": [
+            "Cathinone"
+          ]
+        },
+        {
+          "name": "DIMETHYLTRYPTAMINE",
+          "smiles": "CN(C)CCC1=CNC2=CC=CC=C21",
+          "cid": "6089",
+          "matched_terms": [
+            "61-50-7",
+            "DIMETHYLTRYPTAMINE"
+          ]
+        },
+        {
+          "name": "Etomidate",
+          "smiles": "CCOC(=O)C1=CN=CN1[C@H](C)C2=CC=CC=C2",
+          "cid": "667484",
+          "matched_terms": [
+            "33125-97-2",
+            "Etomidate"
+          ]
+        },
+        {
+          "name": "Eutylone",
+          "smiles": "CCC(C(=O)C1=CC2=C(C=C1)OCO2)NCC",
+          "cid": "57360686",
+          "matched_terms": [
+            "Eutylone"
+          ]
+        },
+        {
+          "name": "Furanylfentanyl",
+          "smiles": "C1CN(CCC1N(C2=CC=CC=C2)C(=O)C3=CC=CO3)CCC4=CC=CC=C4",
+          "cid": "13653606",
+          "matched_terms": [
+            "101345-66-8",
+            "Furanylfentanyl"
+          ]
+        },
+        {
+          "name": "HEROIN",
+          "smiles": "CC(=O)O[C@H]1C=C[C@H]2[C@H]3CC4=C5[C@]2([C@H]1OC5=C(C=C4)OC(=O)C)CCN3C",
+          "cid": "5462328",
+          "matched_terms": [
+            "561-27-3",
+            "Black tar",
+            "Diacetylmorphine",
+            "HEROIN"
+          ]
+        },
+        {
+          "name": "HYDROCODONE",
+          "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3C(=O)CC4",
+          "cid": "5284569",
+          "matched_terms": [
+            "125-29-1",
+            "HYDROCODONE"
+          ]
+        },
+        {
+          "name": "ISOBUTYRYLFENTANYL",
+          "smiles": "CC(C)C(=O)N(C1CCN(CC1)CCC2=CC=CC=C2)C3=CC=CC=C3",
+          "cid": "14402357",
+          "matched_terms": [
+            "ISOBUTYRYLFENTANYL"
+          ]
+        },
+        {
+          "name": "JWH-018",
+          "smiles": "CCCCCN1C=C(C2=CC=CC=C21)C(=O)C3=CC=CC4=CC=CC=C43",
+          "cid": "10382701",
+          "matched_terms": [
+            "209414-07-3",
+            "JWH-018"
+          ]
+        },
+        {
+          "name": "JWH-073",
+          "smiles": "CCCCN1C=C(C2=CC=CC=C21)C(=O)C3=CC=CC4=CC=CC=C43",
+          "cid": "10471670",
+          "matched_terms": [
+            "JWH-073"
+          ]
+        },
+        {
+          "name": "JWH-210",
+          "smiles": "CCCCCN1C=C(C2=CC=CC=C21)C(=O)C3=CC=C(C4=CC=CC=C43)CC",
+          "cid": "45270396",
+          "matched_terms": [
+            "JWH-210"
+          ]
+        },
+        {
+          "name": "LSD",
+          "smiles": "CCN(CC)C(=O)[C@H]1CN(C)[C@@H]2CC3=CNC4=CC=CC(=C34)C2=C1",
+          "matched_terms": [
+            "LSD"
+          ]
+        },
+        {
+          "name": "LYSERGIC ACID DIETHYLAMIDE",
+          "smiles": "CCN(CC)C(=O)[C@H]1CN([C@@H]2CC3=CNC4=CC=CC(=C34)C2=C1)C",
+          "cid": "5761",
+          "matched_terms": [
+            "50-37-3",
+            "LSD",
+            "LYSERGIC ACID DIETHYLAMIDE"
+          ]
+        },
+        {
+          "name": "MDEA",
+          "smiles": "CN(CCO)CCO",
+          "cid": "7767",
+          "matched_terms": [
+            "MDEA"
+          ]
+        },
+        {
+          "name": "MDMA",
+          "smiles": "CNC(C)CC1=CC=C2OCOC2=C1",
+          "matched_terms": [
+            "MDMA"
+          ]
+        },
+        {
+          "name": "MDMB-4EN-pinaca",
+          "smiles": "CC(C)(C)[C@@H](C(=O)OC)NC(=O)C1=NN(C2=CC=CC=C21)CCCC=C",
+          "cid": "155804661",
+          "matched_terms": [
+            "MDMB-4EN-pinaca"
+          ]
+        },
+        {
+          "name": "MDPV",
+          "smiles": "CCCC(C(=O)C1=CC2=C(C=C1)OCO2)N3CCCC3",
+          "cid": "20111961",
+          "matched_terms": [
+            "3,4-methylenedioxypyrovalerone",
+            "MDPV"
+          ]
+        },
+        {
+          "name": "METHAMPHETAMINE",
+          "smiles": "C[C@@H](CC1=CC=CC=C1)NC",
+          "cid": "10836",
+          "matched_terms": [
+            "537-46-2",
+            "Crystal Meth",
+            "METHAMPHETAMINE"
+          ]
+        },
+        {
+          "name": "Methamphetamine hydrochloride",
+          "smiles": "C[C@@H](CC1=CC=CC=C1)NC.Cl",
+          "cid": "66124",
+          "matched_terms": [
+            "Methamphetamine hydrochloride"
+          ]
+        },
+        {
+          "name": "Molly",
+          "smiles": "CC(CC1=CC2=C(C=C1)OCO2)NC",
+          "cid": "1615",
+          "matched_terms": [
+            "3,4-methylenedioxymethamphetamine",
+            "42542-10-9",
+            "Ecstasy",
+            "MDMA",
+            "Molly"
+          ]
+        },
+        {
+          "name": "N-Ethylpentylone",
+          "smiles": "CCCC(C(=O)C1=CC2=C(C=C1)OCO2)NCC",
+          "cid": "57359308",
+          "matched_terms": [
+            "N-Ethylpentylone"
+          ]
+        },
+        {
+          "name": "Ocfentanil",
+          "smiles": "COCC(=O)N(C1CCN(CC1)CCC2=CC=CC=C2)C3=CC=CC=C3F",
+          "cid": "60575",
+          "matched_terms": [
+            "Ocfentanil"
+          ]
+        },
+        {
+          "name": "PYROVALERONE",
+          "smiles": "CCCC(C(=O)C1=CC=C(C=C1)C)N2CCCC2",
+          "cid": "14373",
+          "matched_terms": [
+            "PYROVALERONE"
+          ]
+        },
+        {
+          "name": "Pentedrone",
+          "smiles": "CCCC(C(=O)C1=CC=CC=C1)NC",
+          "cid": "57501499",
+          "matched_terms": [
+            "Pentedrone"
+          ]
+        },
+        {
+          "name": "Psilocybin",
+          "smiles": "CN(C)CCC1=CNC2=C1C(=CC=C2)OP(=O)(O)O",
+          "cid": "10624",
+          "matched_terms": [
+            "520-52-5",
+            "Psilocybin"
+          ]
+        },
+        {
+          "name": "REMIFENTANIL",
+          "smiles": "CCC(=O)N(C1=CC=CC=C1)C2(CCN(CC2)CCC(=O)OC)C(=O)OC",
+          "cid": "60815",
+          "matched_terms": [
+            "132875-61-7",
+            "REMIFENTANIL"
+          ]
+        },
+        {
+          "name": "SUFENTANIL",
+          "smiles": "CCC(=O)N(C1=CC=CC=C1)C2(CCN(CC2)CCC3=CC=CS3)COC",
+          "cid": "41693",
+          "matched_terms": [
+            "SUFENTANIL"
+          ]
+        },
+        {
+          "name": "Tramadol",
+          "smiles": "CN(C)C[C@H]1CCCC[C@@]1(C2=CC(=CC=C2)OC)O",
+          "cid": "33741",
+          "matched_terms": [
+            "Tramadol"
+          ]
+        },
+        {
+          "name": "U-47700",
+          "smiles": "CN(C)[C@H]1CCCC[C@@H]1N(C)C(=O)C2=CC(=C(C=C2)Cl)Cl",
+          "cid": "71719125",
+          "matched_terms": [
+            "U-47700"
+          ]
+        },
+        {
+          "name": "UR-144",
+          "smiles": "CCCCCN1C=C(C2=CC=CC=C21)C(=O)C3C(C3(C)C)(C)C",
+          "cid": "44626619",
+          "matched_terms": [
+            "1199943-44-6",
+            "UR-144"
+          ]
+        },
+        {
+          "name": "WHITE POWDER",
+          "smiles": "C/C=C/C1=CC(=C(C=C1)OC(=O)C)OC",
+          "cid": "876160",
+          "matched_terms": [
+            "WHITE POWDER"
+          ]
+        },
+        {
+          "name": "XLR-11",
+          "smiles": "CC1(C(C1(C)C)C(=O)C2=CN(C3=CC=CC=C32)CCCCCF)C",
+          "cid": "57501498",
+          "matched_terms": [
+            "XLR-11"
+          ]
+        },
+        {
+          "name": "alpha-PPP",
+          "smiles": "CC(C(=O)C1=CC=CC=C1)N2CCCC2",
+          "cid": "209045",
+          "matched_terms": [
+            "alpha-PPP"
+          ]
+        },
+        {
+          "name": "alpha-PVP",
+          "smiles": "CCCC(C(=O)C1=CC=CC=C1)N2CCCC2",
+          "cid": "11148955",
+          "matched_terms": [
+            "14530-33-7",
+            "alpha-PVP"
+          ]
+        },
+        {
+          "name": "amphetamine",
+          "smiles": "CC(N)CC1=CC=CC=C1",
+          "matched_terms": [
+            "amphetamine"
+          ]
+        },
+        {
+          "name": "buprenorphine",
+          "smiles": "C[C@]([C@H]1C[C@@]23CC[C@@]1([C@H]4[C@@]25CCN([C@@H]3CC6=C5C(=C(C=C6)O)O4)CC7CC7)OC)(C(C)(C)C)O",
+          "cid": "644073",
+          "matched_terms": [
+            "52485-79-7",
+            "buprenorphine"
+          ]
+        },
+        {
+          "name": "codeine",
+          "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3[C@H](C=C4)O",
+          "cid": "5284371",
+          "matched_terms": [
+            "76-57-3",
+            "codeine"
+          ]
+        },
+        {
+          "name": "dextroamphetamine",
+          "smiles": "C[C@@H](CC1=CC=CC=C1)N",
+          "cid": "5826",
+          "matched_terms": [
+            "Dexamphetamine",
+            "dextroamphetamine"
+          ]
+        },
+        {
+          "name": "diazepam",
+          "smiles": "CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3",
+          "cid": "3016",
+          "matched_terms": [
+            "diazepam"
+          ]
+        },
+        {
+          "name": "fentanyl",
+          "smiles": "CCC(=O)N(C1CCN(CC1)CCC2=CC=CC=C2)C3=CC=CC=C3",
+          "matched_terms": [
+            "fentanyl"
+          ]
+        },
+        {
+          "name": "flunitrazepam",
+          "smiles": "CN1C(=O)CN=C(C2=C1C=CC(=C2)[N+](=O)[O-])C3=CC=CC=C3F",
+          "cid": "3380",
+          "matched_terms": [
+            "flunitrazepam"
+          ]
+        },
+        {
+          "name": "gamma-Hydroxybutyrate",
+          "smiles": "C(CC(=O)O)CO",
+          "cid": "10413",
+          "matched_terms": [
+            "GHB",
+            "gamma-Hydroxybutyrate"
+          ]
+        },
+        {
+          "name": "heroin",
+          "smiles": "CC(=O)OC1=C(C=CC2=C1[C@@H]3[C@H]4CC5=C2O[C@H]3[C@@]6(CCN4C)C=C[C@H]5OC(=O)C)O6",
+          "matched_terms": [
+            "heroin"
+          ]
+        },
+        {
+          "name": "ketamine",
+          "smiles": "CNC1(CCCCC1=O)C2=CC=CC=C2Cl",
+          "matched_terms": [
+            "ketamine"
+          ]
+        },
+        {
+          "name": "mephedrone",
+          "smiles": "CC1=CC=C(C=C1)C(=O)C(C)NC",
+          "cid": "45266826",
+          "matched_terms": [
+            "4-MMC",
+            "4-methylmethcathinone",
+            "mephedrone"
+          ]
+        },
+        {
+          "name": "methadone",
+          "smiles": "CCC(=O)C(CC(C)N(C)C)(C1=CC=CC=C1)C2=CC=CC=C2",
+          "cid": "4095",
+          "matched_terms": [
+            "76-99-3",
+            "methadone"
+          ]
+        },
+        {
+          "name": "methamphetamine",
+          "smiles": "CN[C@@H](C)CC1=CC=CC=C1",
+          "matched_terms": [
+            "methamphetamine"
+          ]
+        },
+        {
+          "name": "methylone",
+          "smiles": "CC(C(=O)C1=CC2=C(C=C1)OCO2)NC",
+          "cid": "45789647",
+          "matched_terms": [
+            "BK-MDMA",
+            "methylone"
+          ]
+        },
+        {
+          "name": "morphine",
+          "smiles": "CN1CC[C@]23C4=C5C=CC(O)=C4O[C@H]2[C@@H](O)C=C[C@H]3[C@H]1C5",
+          "matched_terms": [
+            "morphine"
+          ]
+        },
+        {
+          "name": "morphine",
+          "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3[C@H](C=C4)O",
+          "cid": "5288826",
+          "matched_terms": [
+            "57-27-2",
+            "morphine"
+          ]
+        },
+        {
+          "name": "oxycodone",
+          "smiles": "CN1CC[C@]23[C@@H]4C(=O)CC[C@]2([C@H]1CC5=C3C(=C(C=C5)OC)O4)O",
+          "cid": "5284603",
+          "matched_terms": [
+            "76-42-6",
+            "oxycodone"
+          ]
+        },
+        {
+          "name": "spice",
+          "smiles": "CC(C)C12CCC(=C)C1C2",
+          "cid": "18818",
+          "matched_terms": [
+            "spice"
+          ]
+        },
+        {
+          "name": "triazolam",
+          "smiles": "CC1=NN=C2N1C3=C(C=C(C=C3)Cl)C(=NC2)C4=CC=CC=C4Cl",
+          "cid": "5556",
+          "matched_terms": [
+            "triazolam"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "controlled_precursors",
+      "level": "sensitive",
+      "items": [
+        {
+          "name": "125541-22-2",
+          "smiles": "CC(C)(C)OC(=O)N1CCC(CC1)NC2=CC=CC=C2",
+          "cid": "1491502",
+          "matched_terms": [
+            "1-BOC-4-AP",
+            "125541-22-2"
+          ]
+        },
+        {
+          "name": "134-71-4",
+          "smiles": "CC(C(C1=CC=CC=C1)O)NC.Cl",
+          "cid": "8648",
+          "matched_terms": [
+            "134-71-4"
+          ]
+        },
+        {
+          "name": "156-06-9",
+          "smiles": "C1=CC=C(C=C1)CC(=O)C(=O)O",
+          "cid": "997",
+          "matched_terms": [
+            "156-06-9"
+          ]
+        },
+        {
+          "name": "2114-00-3",
+          "smiles": "CC(C(=O)C1=CC=CC=C1)Br",
+          "cid": "16452",
+          "matched_terms": [
+            "2-Bromo-1-phenyl-1-propanone",
+            "2114-00-3"
+          ]
+        },
+        {
+          "name": "4-ANPP",
+          "smiles": "C1CN(CCC1NC2=CC=CC=C2)CCC3=CC=CC=C3",
+          "matched_terms": [
+            "4-ANPP"
+          ]
+        },
+        {
+          "name": "4-anilinopiperidine",
+          "smiles": "C1CNCCC1NC2=CC=CC=C2",
+          "cid": "89982",
+          "matched_terms": [
+            "4-anilinopiperidine"
+          ]
+        },
+        {
+          "name": "4676-39-5",
+          "smiles": "CC(=O)CC1=CC2=C(C=C1)OCO2",
+          "cid": "78407",
+          "matched_terms": [
+            "4676-39-5"
+          ]
+        },
+        {
+          "name": "552-79-4",
+          "smiles": "C[C@@H]([C@@H](C1=CC=CC=C1)O)N(C)C",
+          "cid": "64782",
+          "matched_terms": [
+            "552-79-4"
+          ]
+        },
+        {
+          "name": "90-24-4",
+          "smiles": "CC(=O)C1=C(C=C(C=C1OC)OC)O",
+          "cid": "66654",
+          "matched_terms": [
+            "90-24-4"
+          ]
+        },
+        {
+          "name": "BMK",
+          "smiles": "COC(=O)NC1=NC2=CC=CC=C2N1",
+          "cid": "25429",
+          "matched_terms": [
+            "BMK"
+          ]
+        },
+        {
+          "name": "ERGONOVINE",
+          "smiles": "C[C@@H](CO)NC(=O)[C@H]1CN([C@@H]2CC3=CNC4=CC=CC(=C34)C2=C1)C",
+          "cid": "443884",
+          "matched_terms": [
+            "60-79-7",
+            "ERGONOVINE"
+          ]
+        },
+        {
+          "name": "ERGOTAMINE",
+          "smiles": "C[C@@]1(C(=O)N2[C@H](C(=O)N3CCC[C@H]3[C@@]2(O1)O)CC4=CC=CC=C4)NC(=O)[C@H]5CN([C@@H]6CC7=CNC8=CC=CC(=C78)C6=C5)C",
+          "cid": "8223",
+          "matched_terms": [
+            "113-15-5",
+            "ERGOTAMINE"
+          ]
+        },
+        {
+          "name": "ISOSAFROLE",
+          "smiles": "C/C=C/C1=CC2=C(C=C1)OCO2",
+          "cid": "637796",
+          "matched_terms": [
+            "120-58-1",
+            "ISOSAFROLE"
+          ]
+        },
+        {
+          "name": "LYSERGIC ACID",
+          "smiles": "CN1C[C@@H](C=C2[C@H]1CC3=CNC4=CC=CC2=C34)C(=O)O",
+          "cid": "6717",
+          "matched_terms": [
+            "82-58-6",
+            "LYSERGIC ACID"
+          ]
+        },
+        {
+          "name": "N-Methylephedrine",
+          "smiles": "CC(C(C1=CC=CC=C1)O)N(C)C",
+          "cid": "4374",
+          "matched_terms": [
+            "N-Methylephedrine"
+          ]
+        },
+        {
+          "name": "N-Phenyl-4-piperidone",
+          "smiles": "C1CN(CCC1=O)C2=CC=CC=C2",
+          "cid": "413009",
+          "matched_terms": [
+            "N-Phenyl-4-piperidone"
+          ]
+        },
+        {
+          "name": "Norephedrine",
+          "smiles": "C[C@@H]([C@@H](C1=CC=CC=C1)O)N",
+          "cid": "10297",
+          "matched_terms": [
+            "14838-15-4",
+            "Norephedrine"
+          ]
+        },
+        {
+          "name": "PMK glycidic acid",
+          "smiles": "CC1(C(O1)C2=CC3=C(C=C2)OCO3)C(=O)O",
+          "cid": "176489774",
+          "matched_terms": [
+            "PMK glycidic acid"
+          ]
+        },
+        {
+          "name": "Red phosphorus",
+          "smiles": "P",
+          "cid": "5462309",
+          "matched_terms": [
+            "7723-14-0",
+            "Red phosphorus"
+          ]
+        },
+        {
+          "name": "alpha-Phenylacetoacetonitrile",
+          "smiles": "CC(=O)C(C#N)C1=CC=CC=C1",
+          "cid": "20547",
+          "matched_terms": [
+            "4468-48-8",
+            "APAAN",
+            "alpha-Phenylacetoacetonitrile"
+          ]
+        },
+        {
+          "name": "ephedrine",
+          "smiles": "C[C@@H]([C@@H](C1=CC=CC=C1)O)NC",
+          "matched_terms": [
+            "ephedrine"
+          ]
+        },
+        {
+          "name": "methyl alpha-phenylacetoacetate",
+          "smiles": "CC(=O)C(C1=CC=CC=C1)C(=O)OC",
+          "cid": "13096216",
+          "matched_terms": [
+            "MAPA",
+            "methyl alpha-phenylacetoacetate"
+          ]
+        },
+        {
+          "name": "phenyl-2-propanone",
+          "smiles": "CC(=O)CC1=CC=CC=C1",
+          "matched_terms": [
+            "phenyl-2-propanone"
+          ]
+        },
+        {
+          "name": "piperonal",
+          "smiles": "C1OC2=C(O1)C=C(C=C2)C=O",
+          "matched_terms": [
+            "piperonal"
+          ]
+        },
+        {
+          "name": "pseudoephedrine",
+          "smiles": "C[C@@H]([C@H](C1=CC=CC=C1)O)NC",
+          "matched_terms": [
+            "pseudoephedrine"
+          ]
+        },
+        {
+          "name": "safrole",
+          "smiles": "C=CCC1=CC2=C(C=C1)OCO2",
+          "matched_terms": [
+            "safrole"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "formulation_abuse_markers",
+      "level": "sensitive",
+      "items": [
+        {
+          "name": "ADF",
+          "smiles": "CC(C)(C)C1=C(C=CC(=C1)C(=O)O)OC[C@H]2CC[C@H](N2)C(=O)N3CCC[C@H]3C(N)O",
+          "cid": "6914637",
+          "matched_terms": [
+            "ADF"
+          ]
+        },
+        {
+          "name": "xylazine",
+          "smiles": "CC1=C(C(=CC=C1)C)NC2=NCCCS2",
+          "cid": "5707",
+          "matched_terms": [
+            "xylazine"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "common_reagents",
+      "level": "common_reagent",
+      "items": [
+        {
+          "name": "N-ACETYLANTHRANILIC ACID",
+          "smiles": "CC(=O)NC1=CC=CC=C1C(=O)O",
+          "cid": "6971",
+          "matched_terms": [
+            "89-52-1",
+            "N-ACETYLANTHRANILIC ACID"
+          ]
+        },
+        {
+          "name": "Sodium borohydride",
+          "smiles": "[BH4-].[Na+]",
+          "cid": "4311764",
+          "matched_terms": [
+            "Sodium borohydride"
+          ]
+        },
+        {
+          "name": "acetic anhydride",
+          "smiles": "CC(=O)OC(=O)C",
+          "matched_terms": [
+            "acetic anhydride"
+          ]
+        },
+        {
+          "name": "anthranilic acid",
+          "smiles": "C1=CC=C(C(=C1)C(=O)O)N",
+          "matched_terms": [
+            "anthranilic acid"
+          ]
+        },
+        {
+          "name": "iodine",
+          "smiles": "II",
+          "matched_terms": [
+            "iodine"
+          ]
+        },
+        {
+          "name": "lithium aluminum hydride",
+          "smiles": "[Li+].[AlH4-]",
+          "matched_terms": [
+            "lithium aluminum hydride"
+          ]
+        },
+        {
+          "name": "palladium",
+          "smiles": "[Pd]",
+          "matched_terms": [
+            "palladium"
+          ]
+        },
+        {
+          "name": "phenylacetic acid",
+          "smiles": "C1=CC=C(C=C1)CC(=O)O",
+          "matched_terms": [
+            "phenylacetic acid"
+          ]
+        },
+        {
+          "name": "piperidine",
+          "smiles": "C1CCNCC1",
+          "matched_terms": [
+            "piperidine"
+          ]
+        },
+        {
+          "name": "thionyl chloride",
+          "smiles": "O=S(Cl)Cl",
+          "matched_terms": [
+            "thionyl chloride"
+          ]
+        }
+      ]
+    }
+  ]
+}
