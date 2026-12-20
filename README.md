@@ -24,3 +24,6 @@ Similarity search retrieves known routes for structural analogues and related li
 
 
 ## License
+Copyright (c) 2026 Sunshine Lake Pharma Co. Ltd.
+
+The code is licensed under the PolyForm Noncommercial License 1.0.0 for the noncommercial purposes permitted by its terms. Third-party dependencies remain subject to their respective licenses.
